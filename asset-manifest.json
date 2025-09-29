@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/NxtWatch/static/css/main.ad7d2b67.chunk.css",
+    "main.js": "/NxtWatch/static/js/main.f9f868bf.chunk.js",
+    "main.js.map": "/NxtWatch/static/js/main.f9f868bf.chunk.js.map",
+    "runtime-main.js": "/NxtWatch/static/js/runtime-main.5fa831ce.js",
+    "runtime-main.js.map": "/NxtWatch/static/js/runtime-main.5fa831ce.js.map",
+    "static/js/2.01e7447b.chunk.js": "/NxtWatch/static/js/2.01e7447b.chunk.js",
+    "static/js/2.01e7447b.chunk.js.map": "/NxtWatch/static/js/2.01e7447b.chunk.js.map",
+    "index.html": "/NxtWatch/index.html",
+    "static/css/main.ad7d2b67.chunk.css.map": "/NxtWatch/static/css/main.ad7d2b67.chunk.css.map",
+    "static/js/2.01e7447b.chunk.js.LICENSE.txt": "/NxtWatch/static/js/2.01e7447b.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.5fa831ce.js",
+    "static/js/2.01e7447b.chunk.js",
+    "static/css/main.ad7d2b67.chunk.css",
+    "static/js/main.f9f868bf.chunk.js"
+  ]
+}
